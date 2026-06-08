@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXERCÍCIO 01 - JAVASCRIPT</title>
+    <meta name="description" content="...">
+    <meta name="keywords" content="sites,web, frontend">
+    <meta name="author" content="Laura Chelles, laurachelles1806@gmail.com">
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <link rel="icon" type="image/jpg" href="favicon.jpg">
+
+</head>
+<body>
+    <h1>Solicitando informações para o usuário: CONFIRM</h1>
+    <hr>
+    <script>
+        window.alert("Seja bem-vindo ao site");
+        let nome = window.prompt("QUAL É O SEU NOME?");
+        window.alert(nome);
+        console.log(nome);
+        let resposta = window.confirm("Você deseja sair da página?");
+
+        if(resposta==true){
+            setTimeout(() => {
+                window.open("index.html");
+            }, 3000);
+        }else{
+            window.confirm(nome + ", você vai continuar nesse página!");
+        }
+
+    </script>
+</body>
+</html>
