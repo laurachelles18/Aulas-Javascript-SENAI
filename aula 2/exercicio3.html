@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXERCÍCIOS 01 - JAVASCRIPT</title>
+
+    <meta name="description" content="Exercício JavaScript">
+    <meta name="keywords" content="sites, web, frontend">
+    <meta name="author" content="Laura Chelles">
+
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <link rel="icon" type="image/jpg" href="favicon.jpg">
+</head>
+
+<body>
+
+    <h1>DESAFIO 02</h1>
+    <hr>
+
+    <div>
+        <p>ESTAMOS APRENDENDO JAVASCRIPT</p>
+        <hr>
+        <p>Agora vamos mostrar a imagem do desafio.</p>
+    </div>
+
+    <div style="text-align:center; margin-top:20px;">
+        <img id="imagem" src="download.jpg" alt="Imagem"
+             style="width:420px; max-width:100%; border-radius:12px;">
+        <br><br>
+        <button onclick="trocar_imagem()">Trocar Imagem</button>
+    </div>
+
+    <script>
+        function trocar_imagem() {
+            let imagem = document.getElementById("imagem");
+
+            if (imagem.src.includes("download.jpg")) {
+                imagem.src = "sereia.jpg";
+            } else {
+                imagem.src = "download.jpg";
+            }
+        }
+    </script>
+
+</body>
+</html>
